@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f3f3f3;
+}
+
+.grid-page {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  grid-gap: 15px;
+  padding: 20px;
+}
+
+.header {
+  grid-area: header;
+  background: #4caf50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background: #e0e0e0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.main {
+  grid-area: main;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.footer {
+  grid-area: footer;
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Табличная структура для проектов */
+.projects-table {
+  display: grid;
+  grid-template-columns: 50px 1fr 2fr;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+}
+
+.cell {
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+
+.header-cell {
+  background: #ddd;
+  font-weight: bold;
+  text-align: center;
+}
